@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "TrashToTreasure",
+    "slug": "trash-to-treasure",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#10B981"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.trashtotreasure.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "TrashToTreasure needs access to your photos to upload product images.",
+        "NSCameraUsageDescription": "TrashToTreasure needs access to your camera to take product photos.",
+        "NSLocationWhenInUseUsageDescription": "TrashToTreasure needs your location to show nearby items and set your address."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#10B981"
+      },
+      "package": "com.trashtotreasure.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow TrashToTreasure to use your location to find nearby items."
+        }
+      ]
+    ]
+  }
+}
